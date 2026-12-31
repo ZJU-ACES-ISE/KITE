@@ -1,0 +1,26 @@
+{
+  "provider": "openai",
+  "timeout_seconds": 360,
+  "max_retries": 10,
+  "record_full_io": false,
+  "openai": {
+    "api_key": null,
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url": null,
+    "model": "deepseek-v4.1-flash",
+    "temperature": 0.1,
+    "force_chat_completions": true
+  },
+  "embedding": {
+    "provider": "huggingface_local",
+    "model": "BAAI/bge-base-en-v1.5",
+    "batch_size": 32,
+    "device": "cuda",
+    "normalize": true,
+    "local_files_only": true,
+    "required": true
+  },
+  "benchmark": {
+    "require_frozen_target": true
+  }
+}

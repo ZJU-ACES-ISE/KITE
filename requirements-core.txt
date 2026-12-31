@@ -1,0 +1,5 @@
+javalang==0.13.0
+unidiff==0.7.5
+openai>=1.40.0,<3
+pydantic>=2.7.0,<3
+requests>=2.31.0

@@ -1,0 +1,10 @@
+{
+  "defects4j.jsonl": {
+    "sha256": "83798ed1eb5ba654f9f34ca4c34f3356040feb9eb27fb43b56bc17f5ccf53837",
+    "rows": 241
+  },
+  "defects4j_records.jsonl": {
+    "sha256": "0b2d1f5e21e0046359d4a9d5272f01b9d6fab83be1db776e14e01f20b5c14729",
+    "rows": 202
+  }
+}
